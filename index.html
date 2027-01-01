@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Free Image Compressor, Resizer & Converter Online | ImageGenius</title>
+  <meta name="description" content="Compress, resize and convert images online for free. Process JPG, PNG and WebP images privately in your browser, with batch tools and instant downloads.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="ImageGenius">
+  <link rel="canonical" href="https://image-genius.pages.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ImageGenius — Free Image Tools Online">
+  <meta property="og:description" content="Compress, resize and convert images privately in your browser. Free, fast and simple.">
+  <meta property="og:url" content="https://image-genius.pages.dev/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ImageGenius — Free Image Tools Online">
+  <meta name="twitter:description" content="Free online image compressor, resizer and converter.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%234f46e5'/%3E%3Cpath d='M14 45 27 29l8 9 7-8 9 15H14Z' fill='white'/%3E%3Ccircle cx='42' cy='20' r='5' fill='%23a5f3fc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"ImageGenius","url":"https://image-genius.pages.dev/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based image compressor, resizer and JPG, PNG and WebP converter."}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="ImageGenius home"><span class="brand-mark">✦</span><span>Image<span>Genius</span></span></a>
+    <nav class="nav-links"><a href="#tools" data-i18n="navTools">Tools</a><a href="#how" data-i18n="navHow">How it works</a><a href="privacy.html" data-i18n="navPrivacy">Privacy</a></nav>
+    <label class="language-wrap"><span class="sr-only">Language</span><select id="language"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">YOUR IMAGES, UNDER YOUR CONTROL</span></div>
+      <h1 data-i18n="heroTitle">Image editing made <span>simple.</span></h1>
+      <p class="hero-copy" data-i18n="heroCopy">Compress, resize and convert your images in seconds. No uploads, no accounts, no fuss.</p>
+      <div class="hero-points"><span>✓ <span data-i18n="pointPrivate">Private by design</span></span><span>✓ <span data-i18n="pointFree">Free to use</span></span><span>✓ <span data-i18n="pointBatch">Batch processing</span></span></div>
+    </section>
+
+    <section class="workspace" id="tools">
+      <div class="workspace-head"><div><span class="section-kicker" data-i18n="workspaceKicker">IMAGE WORKSPACE</span><h2 data-i18n="workspaceTitle">Make your images lighter.</h2></div><span class="local-pill"><span></span><span data-i18n="localBadge">Processed locally</span></span></div>
+      <div class="workspace-grid">
+        <div class="upload-panel">
+          <label class="dropzone" id="dropzone" for="fileInput">
+            <input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif" multiple>
+            <span class="upload-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 16.5v2A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg></span>
+            <strong data-i18n="dropTitle">Drop your images here</strong>
+            <span data-i18n="dropCopy">or browse files from your device</span>
+            <span class="file-types">JPG · PNG · WEBP · GIF · BMP · AVIF</span>
+            <span class="browse-btn" data-i18n="browse">Choose images</span>
+          </label>
+          <div class="privacy-note"><span>⌑</span><span data-i18n="privacyNote">Your images stay on this device. They are never uploaded.</span></div>
+          <div class="queue-head"><strong data-i18n="queueTitle">Your images</strong><button id="clearAll" class="text-button" type="button" disabled data-i18n="clearAll">Clear all</button></div>
+          <div id="fileList" class="file-list"><div class="empty-state" data-i18n="emptyState">Your selected images will appear here.</div></div>
+        </div>
+
+        <div class="settings-panel">
+          <div class="settings-title"><span class="settings-icon">⚙</span><div><h3 data-i18n="settingsTitle">Export settings</h3><p data-i18n="settingsCopy">Choose how your images should look.</p></div></div>
+          <div class="field-group"><label for="format" data-i18n="formatLabel">Output format</label><select id="format"><option value="image/webp">WebP · smaller files</option><option value="image/jpeg">JPG · photographs</option><option value="image/png">PNG · transparency</option></select><small data-i18n="formatHint">WebP is a great choice for smaller file sizes.</small></div>
+          <div class="field-group"><div class="label-line"><label for="quality" data-i18n="qualityLabel">Image quality</label><output id="qualityValue">82%</output></div><input id="quality" type="range" min="10" max="100" value="82"><div class="range-labels"><span data-i18n="smaller">Smaller file</span><span data-i18n="better">Better quality</span></div></div>
+          <div class="field-group"><label data-i18n="resizeLabel">Resize dimensions</label><div class="dimension-row"><div><span data-i18n="widthLabel">Width</span><input id="width" type="number" min="1" max="12000" placeholder="Original"></div><button id="lockRatio" class="ratio-button active" type="button" aria-label="Keep aspect ratio" aria-pressed="true">↔</button><div><span data-i18n="heightLabel">Height</span><input id="height" type="number" min="1" max="12000" placeholder="Original"></div></div><label class="check-line"><input id="keepRatio" type="checkbox" checked><span data-i18n="keepRatio">Keep original aspect ratio</span></label><small data-i18n="resizeHint">Leave both fields empty to keep original dimensions.</small></div>
+          <div class="field-group"><label for="background" data-i18n="backgroundLabel">Transparent background</label><select id="background"><option value="transparent" data-i18n="transparent">Keep transparency where supported</option><option value="#ffffff" data-i18n="white">White background (for JPG)</option></select></div>
+          <button id="processBtn" class="primary-btn" type="button" disabled><span>✦</span><span data-i18n="process">Process images</span><span class="btn-arrow">→</span></button>
+          <p class="settings-foot" data-i18n="settingsFoot">Original files are never changed.</p>
+        </div>
+      </div>
+      <section class="results" id="results" hidden>
+        <div class="results-head"><div><span class="section-kicker" data-i18n="resultsKicker">READY TO SAVE</span><h3 data-i18n="resultsTitle">Your optimized images</h3></div><button id="downloadAll" class="secondary-btn" type="button" disabled data-i18n="downloadAll">Download all</button></div>
+        <div id="resultList" class="result-list"></div>
+      </section>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="ad-space" aria-label="Advertisement"><span data-i18n="adLabel">ADVERTISEMENT</span><div data-i18n="adSpace">Advertisement space</div></section>
+
+    <section class="features" id="how">
+      <div class="section-intro"><span class="section-kicker" data-i18n="whyKicker">WHY IMAGEGENIUS</span><h2 data-i18n="whyTitle">Everything you need. Nothing you don't.</h2><p data-i18n="whyCopy">Useful image tools that work right in your browser.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-symbol purple">◒</span><h3 data-i18n="feature1Title">Smart compression</h3><p data-i18n="feature1Copy">Reduce image file sizes with adjustable quality and instant results.</p></article>
+        <article class="feature-card"><span class="feature-symbol blue">⌗</span><h3 data-i18n="feature2Title">Resize with control</h3><p data-i18n="feature2Copy">Set exact dimensions or keep the original proportions automatically.</p></article>
+        <article class="feature-card"><span class="feature-symbol green">⇄</span><h3 data-i18n="feature3Title">Convert formats</h3><p data-i18n="feature3Copy">Export to WebP, JPG or PNG for the way you use your images.</p></article>
+        <article class="feature-card"><span class="feature-symbol orange">▦</span><h3 data-i18n="feature4Title">Work in batches</h3><p data-i18n="feature4Copy">Add multiple images and process them with the same settings.</p></article>
+      </div>
+    </section>
+
+    <section class="guide">
+      <div><span class="section-kicker" data-i18n="guideKicker">QUICK GUIDE</span><h2 data-i18n="guideTitle">How to compress an image online</h2></div>
+      <ol><li data-i18n="step1">Select one or more images from your device.</li><li data-i18n="step2">Choose an output format and image quality.</li><li data-i18n="step3">Optionally enter new dimensions for resizing.</li><li data-i18n="step4">Process your images and download the results.</li></ol>
+    </section>
+    <section class="faq"><h2 data-i18n="faqTitle">Frequently asked questions</h2><details><summary data-i18n="faq1q">Are my images uploaded to a server?</summary><p data-i18n="faq1a">No. ImageGenius processes selected files locally in your browser. Your images are not sent to our servers.</p></details><details><summary data-i18n="faq2q">Which image formats are supported?</summary><p data-i18n="faq2a">You can select common JPG, PNG, WebP, GIF, BMP and AVIF images. Export is available as WebP, JPG or PNG, depending on browser support.</p></details><details><summary data-i18n="faq3q">Is ImageGenius free?</summary><p data-i18n="faq3a">Yes. The image tools are free to use and do not require an account.</p></details><details><summary data-i18n="faq4q">Will compression always make a file smaller?</summary><p data-i18n="faq4a">Not always. Results depend on the original format, image content, dimensions and selected quality. PNG can be larger when converting from a compressed photo.</p></details></section>
+  </main>
+  <footer><a class="brand footer-brand" href="./"><span class="brand-mark">✦</span><span>Image<span>Genius</span></span></a><p data-i18n="footerCopy">Free image tools. Private by design.</p><div><a href="privacy.html" data-i18n="navPrivacy">Privacy</a><a href="terms.html" data-i18n="navTerms">Terms</a><a href="mailto:albetinho2006@gmail.com">Contact</a></div><small>© <span id="year"></span> ImageGenius</small></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
